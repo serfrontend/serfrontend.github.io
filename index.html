@@ -1,465 +1,291 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-02ZRY2HD1E"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-
-        gtag('config', 'G-02ZRY2HD1E');
-    </script>
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Serliv: Cursos e E-books de Programação Front-end</title>
-    <meta name="description"
-        content="Aprenda programação Front-end com os melhores cursos e e-books da Serliv. Domine HTML, CSS, JavaScript e Figma. Comece sua jornada agora!">
-    <meta name="keywords"
-        content="programação front-end, cursos front-end, e-books programação, HTML, CSS, JavaScript, Figma, desenvolvimento web, Serliv">
-    <meta name="author" content="Serliv">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://serliv.com/index.html">
-
-    <meta property="og:title" content="Serliv: Cursos e E-books de Programação Front-end">
-    <meta property="og:description"
-        content="Aprenda programação Front-end com os melhores cursos e e-books da Serliv. Domine HTML, CSS, JavaScript e Figma. Comece sua jornada agora!">
-    <meta property="og:image" content="/images/serliv-og-image.png">
-    <meta property="og:url" content="https://serliv.com/index.html">
-    <meta property="og:type" content="website">
-
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-        rel="stylesheet">
-
-    <!-- <link rel="stylesheet" href="styles/estilo.css"> -->
-    <link rel="preload" href="./styles/estilo-aboveTheFold.css" as="style">
-    <link rel="stylesheet" href="./styles/estilo-aboveTheFold.css">
-    <link rel="preload" href="./styles/estilo.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript>
-        <link rel="stylesheet" href="./styles/estilo.css">
-    </noscript>
-
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Serliv — Cursos e e-books de programação front-end</title>
+  <meta name="description" content="Aprenda front-end com Daniel Tapias Morales. Cursos, e-books e aulas gratuitas de HTML, CSS, JavaScript, React e design de interfaces com Figma.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="canonical" href="https://serliv.com/">
+  <meta property="og:title" content="Serliv — Front-end na prática">
+  <meta property="og:description" content="Cursos e e-books de HTML, CSS, JavaScript, React e Figma com Daniel Tapias Morales.">
+  <meta property="og:image" content="https://serliv.com/images/serliv-og-image.png">
+  <meta property="og:url" content="https://serliv.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/serliv.css">
+  <script defer src="js/serliv.js"></script>
+  <script defer src="js/terminal.js"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-02ZRY2HD1E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-02ZRY2HD1E');
+  </script>
 </head>
+<body id="topo">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24">
+      <path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/>
+    </symbol>
+    <symbol id="layers" viewBox="0 0 24 24">
+      <path d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24">
+      <path d="M23.35 6.4a3 3 0 0 0-2.1-2.12C19.38 3.78 12 3.78 12 3.78s-7.38 0-9.25.5A3 3 0 0 0 .65 6.4 31 31 0 0 0 .14 12c0 1.87.16 3.8.51 5.6a3 3 0 0 0 2.1 2.12c1.87.5 9.25.5 9.25.5s7.38 0 9.25-.5a3 3 0 0 0 2.1-2.12c.35-1.8.51-3.73.51-5.6 0-1.87-.16-3.8-.51-5.6ZM9.6 8.46 15.8 12l-6.2 3.54Z" fill-rule="evenodd"/>
+    </symbol>
+    <symbol id="html" viewBox="0 0 32 32">
+      <path fill-rule="evenodd" d="M2 1h28l-2.6 27L16 31 4.6 28ZM7.5 7l.9 10h11.8l-.4 4.2-3.8 1-3.8-1-.2-2.6H8.7l.4 5.1 6.9 2 6.9-2 .9-10H11.4l-.3-3.4h13L24.5 7Z"/>
+    </symbol>
+    <symbol id="css" viewBox="0 0 32 32">
+      <path fill-rule="evenodd" d="M2 1h28l-2.6 27L16 31 4.6 28ZM7.5 7l.3 3.3h13l-.3 3.4H8.2l.3 3.3h11.7l-.4 4.2-3.8 1-3.8-1-.2-2.6H8.7l.4 5.1 6.9 2 6.9-2L24.5 7Z"/>
+    </symbol>
+    <symbol id="js" viewBox="0 0 32 32">
+      <path fill-rule="evenodd" d="M1 1h30v30H1Zm13.95 13.1h-2.88v9.47c0 2.12-.96 2.41-1.81 2.41-1.03 0-1.47-.69-1.94-1.55l-2.39 1.44c.75 1.59 2.22 2.8 4.46 2.8 2.85 0 4.56-1.42 4.56-5.04Zm2.05 11.6c.86 1.69 2.6 2.97 5.31 2.97 2.83 0 4.78-1.45 4.78-4.1 0-2.37-1.36-3.42-3.86-4.49l-.73-.31c-1.26-.55-1.8-.91-1.8-1.81 0-.74.55-1.3 1.41-1.3.85 0 1.35.37 1.86 1.3l2.27-1.46c-.96-1.72-2.25-2.53-4.13-2.53-2.64 0-4.29 1.67-4.29 3.97 0 2.42 1.41 3.55 3.54 4.46l.74.31c1.34.59 2.06.96 2.06 1.9 0 .83-.75 1.45-1.95 1.45-1.44 0-2.25-.79-2.9-1.83Z"/>
+    </symbol>
+    <symbol id="react" viewBox="0 0 36 32">
+      <circle cx="18" cy="16" r="3.1"/>
+      <g fill="none" stroke="currentColor" stroke-width="1.65">
+        <ellipse cx="18" cy="16" rx="17" ry="6.5"/>
+        <ellipse cx="18" cy="16" rx="17" ry="6.5" transform="rotate(60 18 16)"/>
+        <ellipse cx="18" cy="16" rx="17" ry="6.5" transform="rotate(-60 18 16)"/>
+      </g>
+    </symbol>
+    <symbol id="figma" viewBox="0 0 24 32">
+      <path d="M11.5 1h-5a4.7 4.7 0 0 0 0 9.4h5Zm1 0h5a4.7 4.7 0 0 1 0 9.4h-5Zm-1 10.3h-5a4.7 4.7 0 0 0 0 9.4h5Zm0 10.3h-5A4.7 4.7 0 1 0 11.5 26Z"/>
+      <circle cx="17.3" cy="16" r="4.7"/>
+    </symbol>
+  </svg>
 
-<body class="no-js" id="topo">
+  <header class="masthead wrap">
+    <a class="wordmark" href="#topo" aria-label="Serliv, início">
+      <!-- <img src="favicon.svg" width="46" height="46" alt="">serliv</a> -->
+       <img src="images/logo-serliv.svg" alt="Serliv Logotipo">
+    <a class="channel" data-screen="video" href="https://www.youtube.com/@serliv">
+      <svg aria-hidden="true"><use href="#play"/></svg>YouTube
+    </a>
+    <button class="toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden></button>
+    <nav id="menu" aria-label="Principal">
+      <a data-screen="code" href="#courses">Cursos</a>
+      <a data-screen="read" href="#ebooks">E-books</a>
+      <a data-screen="heart" href="#depoimentos">Depoimentos</a>
+      <a data-screen="talk" href="#channels">Comunidade</a>
+    </nav>
+  </header>
 
-    <div class="logoicon md-hide">
-        <div class="logoicon__logo"><a href="#"><img src="images/logo-serliv.svg" alt="Serliv Logotipo"></a></div>
+  <main id="conteudo">
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <p class="prompt">Olá, mundo!</p>
+        <h1 id="headline">Front-end<br>na prática<span class="period">.</span></h1>
+        <p class="lead">Aprenda a criar sites e aplicações do zero com os cursos e e-books de <strong>Daniel Tapias Morales.</strong></p>
+        <div class="actions">
+          <a class="button" data-screen="code" href="#courses"><svg class="line" aria-hidden="true"><use href="#layers"/></svg>Explorar cursos</a>
+          <a class="text-link" data-screen="read" href="#ebooks"><svg class="line" aria-hidden="true"><use href="#book"/></svg>Ver e-books</a>
+        </div>
+      </div>
 
-        <button class="hamburger" data-hamburger-toggle tabindex="0">
-            <img src="images/menu-icon.svg" alt="ícone de menu" class="hamburger__icon">
+      <div class="terminal">
+        <button id="computer" type="button" aria-label="Jogar Pule os bugs" aria-describedby="instruction" disabled>
+          <img class="machine" src="images/terminal.jpg"
+            srcset="images/terminal-small.jpg 720w, images/terminal.jpg 1254w"
+            sizes="(max-width: 47rem) min(83vw, 23rem), min(43vw, 40rem)"
+            alt="" width="1254" height="1254" fetchpriority="high">
+          <img class="badge" src="images/logo-serliv.svg" alt="">
+          <span class="display" aria-hidden="true">
+            <svg class="pixel" viewBox="0 0 32 24" hidden>
+              <path id="code" d="M9 7h2v2H9v2H7v2h2v2h2v2H9v-2H7v-2H5v-2h2V9h2zm14 0h-2v2h2v2h2v2h-2v2h-2v2h2v-2h2v-2h2v-2h-2V9h-2zM17 5h2v4h-1v3h-1v3h-1v4h-2v-4h1v-3h1V9h1z"/>
+              <path id="read" fill-rule="evenodd" d="M5 6h8v1h2v1h2V7h2V6h8v12h-8v1h-6v-1H5zm2 2v8h6v1h2V10h-2V8zm18 0h-6v2h-2v7h2v-1h6z"/>
+              <path id="heart" d="M6 7h2V5h6v2h4V5h6v2h2v6h-2v2h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2H8v-2H6z"/>
+              <path id="talk" fill-rule="evenodd" d="M6 5h20v12h-9v2h-3v2h-3v-4H6zm2 2v8h16V7zm3 3h2v2h-2zm4 0h2v2h-2zm4 0h2v2h-2z"/>
+              <path id="video" d="M11 5h2v1h2v1h2v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-2v1h-2v1h-2z"/>
+            </svg>
+            <svg class="face" viewBox="0 0 32 24">
+              <g class="eyes"><path d="M10 6h3v6h-3zm9 0h3v6h-3z"/></g>
+              <path d="M7 14h2v2h2v1h10v-1h2v-2h2v3h-2v1h-2v1H11v-1H9v-1H7Z"/>
+            </svg>
+            <canvas width="256" height="192" hidden></canvas>
+          </span>
+          <span class="hint" hidden>
+            <svg viewBox="0 0 22 14" aria-hidden="true"><path fill-rule="evenodd" d="M3 0h16v2h2v5h1v7h-5v-2h-2v-2H7v2H5v2H0V7h1V2h2Zm2 2v2H3v2h2v2h2V6h2V4H7V2Zm9 3v2h2V5Zm3-2v2h2V3Z"/></svg>
+            <span id="instruction">Clique para jogar</span>
+          </span>
         </button>
-    </div>
+        <button type="button" class="exit" hidden>Sair do jogo</button>
+        <span class="sr" id="score" role="status"></span>
+      </div>
+    </section>
 
-    <header class="header">
-        <div class="container">
+    <ul class="stack wrap" aria-label="Tecnologias abordadas">
+      <li><svg aria-hidden="true"><use href="#html"/></svg>HTML5</li>
+      <li><svg aria-hidden="true"><use href="#css"/></svg>CSS3</li>
+      <li><svg aria-hidden="true"><use href="#js"/></svg>JavaScript</li>
+      <li><svg aria-hidden="true"><use href="#react"/></svg>React</li>
+      <li><svg aria-hidden="true"><use href="#figma"/></svg>Figma</li>
+    </ul>
 
-            <div class="logoicon__logo sm-hide md-show"><a href="#"><img src="images/logo-serliv.svg"
-                        alt="Serliv Logotipo"></a></div>
+    <section id="courses" class="section wrap">
+      <p class="prompt">Foco nos fundamentos</p>
+      <h2>Cursos<span class="period">.</span></h2>
+      <div class="catalog">
+        <details name="courses" open>
+          <summary><h3><span class="tech html"><svg aria-hidden="true"><use href="#html"/></svg></span>Web Front-end Fundamentos</h3></summary>
+          <div class="course-info">
+            <p>Crie suas primeiras páginas com HTML e CSS, adapte os layouts a diferentes telas e dê vida aos projetos com JavaScript.</p>
+            <div class="actions">
+              <a class="button buy" href="https://www.udemy.com/payment/checkout/express/course/1616938/?discountCode=CP-DESC-20261105">Comprar curso</a>
+              <a class="under syllabus" href="https://www.udemy.com/course/curso-web-design-fundamentos-aprenda-html-css-e-javascript/?referralCode=B36B674DD7452AB44C7A&amp;couponCode=CP-DESC-20261105">Ver conteúdo na Udemy</a>
+            </div>
+          </div>
+        </details>
+        <details name="courses">
+          <summary><h3><span class="tech js"><svg aria-hidden="true"><use href="#js"/></svg></span>Lógica de Programação com JavaScript</h3></summary>
+          <div class="course-info">
+            <p>Aprenda a dividir um problema em etapas e a escrever algoritmos com variáveis, condições, laços, funções e estruturas de dados.</p>
+            <div class="actions">
+              <a class="button buy" href="https://www.udemy.com/payment/checkout/express/course/1337284/?discountCode=CP-DESC-20261105">Comprar curso</a>
+              <a class="under syllabus" href="https://www.udemy.com/course/logica-de-programacao-com-javascript-iniciando-no-frontend/?referralCode=90E65511BF3E1196B084&amp;couponCode=CP-DESC-20261105">Ver conteúdo na Udemy</a>
+            </div>
+          </div>
+        </details>
+        <details name="courses">
+          <summary><h3><span class="tech react"><svg aria-hidden="true"><use href="#react"/></svg></span>React JS</h3></summary>
+          <div class="course-info">
+            <p>Construa uma aplicação com componentes reutilizáveis. Aprenda a trabalhar com estado, efeitos e contexto e a investigar problemas de desempenho.</p>
+            <div class="actions">
+              <a class="button buy" href="https://www.udemy.com/payment/checkout/express/course/7129299/?discountCode=CP-DESC-20261105">Comprar curso</a>
+              <a class="under syllabus" href="https://www.udemy.com/course/curso-de-react/?referralCode=C7E3459AA747C5BC8BC8&amp;couponCode=CP-DESC-20261105">Ver conteúdo na Udemy</a>
+            </div>
+          </div>
+        </details>
+        <details name="courses">
+          <summary><h3><span class="tech figma"><svg aria-hidden="true"><use href="#figma"/></svg></span>Do Figma ao código</h3></summary>
+          <div class="course-info">
+            <p>Desenhe uma interface no Figma e transforme o layout em uma página responsiva com HTML e CSS.</p>
+            <div class="actions">
+              <a class="button buy" href="https://www.udemy.com/payment/checkout/express/course/4747076/?discountCode=CP-DESC-20261105">Comprar curso</a>
+              <a class="under syllabus" href="https://www.udemy.com/course/curso-do-figma-ao-codigo-o-design-da-interface-web-completo/?referralCode=AA0F15781CD612D52A6D&amp;couponCode=CP-DESC-20261105">Ver conteúdo na Udemy</a>
+            </div>
+          </div>
+        </details>
+        <details name="courses">
+          <summary><h3><span class="tech design"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M1 2h13v13H1zm16 13L24 1l7 14zM1 31l13-14v14zm16-7a7 7 0 1 1 14 0 7 7 0 1 1-14 0"/></svg></span>Design e Planejamento Web</h3></summary>
+          <div class="course-info">
+            <p>Planeje o conteúdo e a navegação de um site. Use hierarquia visual, cores e tipografia para guiar quem visita a página.</p>
+            <div class="actions">
+              <a class="button buy" href="https://www.udemy.com/payment/checkout/express/course/6804285/?discountCode=CP-DESC-20261105">Comprar curso</a>
+              <a class="under syllabus" href="https://www.udemy.com/course/design-e-planejamento-web-para-sites-de-alto-nivel/?referralCode=3C33D18BA1C270B373F9&amp;couponCode=CP-DESC-20261105">Ver conteúdo na Udemy</a>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
 
-            <nav class="nav-menu">
-                <ul>
-                    <li><a href="#courses">Cursos Serliv</a></li>
-                    <li><a href="#ebooks">E-books Serliv</a></li>
-                    <li><a href="#channels">Siga-nos em nossos Canais</a></li>
-                    <li><a href="#socialmedia">Contatos</a></li>
-                </ul>
-                <div class="menu-active-bar"></div>
-            </nav>
+    <dialog aria-labelledby="purchase-title" id="checkout" closedby="any">
+      <form method="dialog"><button class="close" aria-label="Fechar">×</button></form>
+      <p class="prompt">Compra na Udemy</p>
+      <h2 id="purchase-title">Antes de comprar</h2>
+      <p>Se ainda não tem uma conta, <a class="under" id="signup" href="https://www.udemy.com/join/signup-popup/">cadastre-se na Udemy</a>.</p>
+      <p>Confira se o cupom do instrutor <strong id="coupon"></strong> foi aplicado e verifique o preço final antes de pagar.</p>
+      <label><input type="checkbox" id="dismiss"> Não mostrar novamente</label>
+      <a class="button" id="purchase" href="https://www.udemy.com/">Continuar para a Udemy</a>
+    </dialog>
+
+    <section class="shelf" id="ebooks">
+      <div class="section wrap">
+        <p class="prompt">Biblioteca digital</p>
+        <h2>E-books<span class="period">.</span></h2>
+        <div class="books">
+          <article>
+            <a class="cover" href="livro-html-css/" aria-label="Saiba mais sobre HTML e CSS"><img loading="lazy" src="images/livros/livro-html-css-4x.png" alt=""></a>
+            <h3>HTML e CSS</h3>
+            <p>Construa sua primeira página com exemplos e exercícios de HTML e CSS.</p>
+            <div class="reading"><a href="https://drive.google.com/file/d/1edJXx1xOjmIzuCmx89T5_d5xLEd40mKy/view?usp=sharing">Ler amostra</a><a href="livro-html-css/">Saiba mais</a></div>
+            <a class="button" href="https://pay.hotmart.com/S100604002I">Comprar por R$ 34,90</a>
+          </article>
+          <article>
+            <a class="cover" href="melhores-praticas-js/" aria-label="Saiba mais sobre Melhores Práticas JavaScript"><img loading="lazy" src="images/livros/melhorias-js-4x.png" alt=""></a>
+            <h3>Melhores Práticas JavaScript</h3>
+            <p>Melhore a organização e a legibilidade do seu código com exemplos práticos.</p>
+            <div class="reading"><a href="https://drive.google.com/file/d/1xcwOqrZ287QyJivQ5qEngwfHOlJfB3HP/view?usp=sharing">Ler amostra</a><a href="melhores-praticas-js/">Saiba mais</a></div>
+            <a class="button" href="https://pay.hotmart.com/W97225734H">Comprar por R$ 22,90</a>
+          </article>
+          <article>
+            <a class="cover" href="livro-refatoracao-javascript/" aria-label="Saiba mais sobre 50 Dicas de Refatoração com JavaScript"><img loading="lazy" src="images/livros/refatoracao-js-4x.png" alt=""></a>
+            <h3>50 Dicas de Refatoração com JavaScript</h3>
+            <p>Compare o antes e o depois de cada trecho e entenda o motivo de cada mudança.</p>
+            <div class="reading"><a href="https://drive.google.com/file/d/1yuLJ37psCx1CjL-WnVVq5V2GzcNn3WhU/view?usp=sharing">Ler amostra</a><a href="livro-refatoracao-javascript/">Saiba mais</a></div>
+            <a class="button" href="https://pay.hotmart.com/B92973901Y">Comprar por R$ 14,90</a>
+          </article>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main>
+    <section id="depoimentos" class="section wrap reviews" aria-labelledby="students">
+      <h2 id="students" class="prompt">Depoimentos dos alunos</h2>
+      <div class="quotes" aria-live="polite">
+        <figure>
+          <blockquote>“Comecei sem saber nada sobre desenvolvimento web ou programação, ainda estou no segundo módulo do curso, mas com a base do meu site praticamente pronta.”</blockquote>
+          <figcaption>João Gabriel</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Estou amando o nível de detalhes da explicação do conteúdo pelo professor Daniel. Além disso, ele é super ágil em responder dúvidas e as responde com excelência. Recomendo!”</blockquote>
+          <figcaption>Thais Medeiros</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Eu nunca imaginei que seria tão gratificante estudar programação. Está sendo uma experiência extraordinária.”</blockquote>
+          <figcaption>Jhone Silva Osorio</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Nenhum termo técnico é utilizado sem que ele explique o que é o termo utilizado.”</blockquote>
+          <figcaption>Daniel Augusto Brito de Carvalho</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“A didática do curso é excelente, realmente não imaginava que eu iria entender bastante conteúdo em tão pouco tempo de estudo.”</blockquote>
+          <figcaption>Aleandro Souza Silva</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Não basta assistir e fazer o curso uma única vez, faça e refaça tudo do zero até aprender!”</blockquote>
+          <figcaption>Jos Carlos Dos Santos</figcaption>
+        </figure>
+        <figure>
+          <blockquote>“Para quem não sabe nada (tipo eu) estou achando bom, mas lógico que assistindo, fazendo os exercícios propostos em aula e tento fazer alguns extras fora do curso.”</blockquote>
+          <figcaption>Danilo Cesar Do Prado</figcaption>
+        </figure>
+      </div>
+      <div class="pages" hidden>
+        <button type="button" data-step="-1" aria-label="Depoimento anterior">&lt;</button>
+        <span></span>
+        <button type="button" data-step="1" aria-label="Próximo depoimento">&gt;</button>
+      </div>
+    </section>
 
-        <section class="hero">
-            <div class="container container-max-width">
-                <h1 class="hero__title">O Melhor Lugar para iniciar sua jornada na <span
-                        class="hero__title--upper">Programação <span class="no-wrap">Front-end</span></span></h1>
-                <div><a href="#courses" class="btn hero__cta">Conheça nossos cursos</a></div>
-            </div>
-        </section>
-
-        <section class="courses container container-max-width" id="courses">
-            <div class="courses__title">
-                <h2 class="h2">Os Melhores Cursos <span class="title--thin"> Você Encontra Aqui</span></h2>
-            </div>
-            <div class="courses__list">
-
-                <article class="courses__card">
-
-                    <picture class="courses__card__img">
-                        <source type="image/webp" srcset="images/cursos/curso-react.webp">
-                        <img loading="lazy" src="images/cursos/curso-react.png" alt="" width="424" height="240">
-                    </picture>
-
-                    <div class="courses__card__content">
-                        <h3 class="h3">React JS <span class="title--thin">Domine a biblioteca de verdade</span> </h3>
-                        <p>Aqui você vai entender React de verdade. E não só copiar e colar código ou instalar um monte
-                            de pacote sem saber a fundo o porquê de cada coisa.</p>
-
-                        <div class="courses__card__ctas">
-                            <a href="https://www.udemy.com/course/curso-de-react/?referralCode=C7E3459AA747C5BC8BC8&couponCode=CP-DESC-20261105"
-                                class="btn btn--stroke">Ver Conteúdo</a>
-                            <a href="https://www.udemy.com/payment/checkout/express/course/7129299/?discountCode=CP-DESC-20261105"
-                                class="btn" data-modal-cupom data-modal-title="Curso React JS de Verdade"
-                                data-modal-product-url="https://www.udemy.com/course/curso-de-react/?referralCode=C7E3459AA747C5BC8BC8&couponCode=CP-DESC-20261105">Quero
-                                Comprar</a>
-                        </div>
-                    </div>
-                </article>
-
-
-                <article class="courses__card">
-
-                    <picture class="courses__card__img">
-                        <source type="image/webp" srcset="images/cursos/curso-web-fundamentos.webp">
-                        <img loading="lazy" src="images/cursos/curso-web-fundamentos.png" alt="" width="424"
-                            height="240">
-                    </picture>
-
-                    <div class="courses__card__content">
-                        <h3 class="h3">Web Fundamentos Front-end <span class="title--thin">HTML + CSS +
-                                Javascript</span> </h3>
-                        <p>Crie seus sites na internet. Aqui você irá aprender DE VERDADE o HTML e CSS e terá uma base
-                            do Javascript.</p>
-
-                        <div class="courses__card__ctas">
-                            <a href="https://www.udemy.com/course/curso-web-design-fundamentos-aprenda-html-css-e-javascript/?referralCode=B36B674DD7452AB44C7A&couponCode=CP-DESC-20261105"
-                                class="btn btn--stroke">Ver Conteúdo</a>
-                            <a href="https://www.udemy.com/payment/checkout/express/course/1616938/?discountCode=CP-DESC-20261105"
-                                class="btn" data-modal-cupom data-modal-title="Web Fundamentos Front-end: HTML + CSS +
-                                Javascript"
-                                data-modal-product-url="https://www.udemy.com/course/curso-web-design-fundamentos-aprenda-html-css-e-javascript/?referralCode=B36B674DD7452AB44C7A&couponCode=CP-DESC-20261105">Quero
-                                Comprar</a>
-                        </div>
-                    </div>
-                </article>
-
-
-                <article class="courses__card">
-
-                    <picture class="courses__card__img">
-                        <source type="image/webp" srcset="images/cursos/curso-design-planejamento-web.png">
-                        <img loading="lazy" src="images/cursos/curso-design-planejamento-web.png" alt="" width="424"
-                            height="240">
-                    </picture>
-
-                    <div class="courses__card__content">
-                        <h3 class="h3">Design e Planejamento Web <span class="title--thin">Para sites de alto
-                                impacto</span> </h3>
-                        <p>Aprenda design, usabilidade e planejamento para criar páginas web bem estruturadas, modernas
-                            e funcionais.</p>
-
-                        <div class="courses__card__ctas">
-                            <a href="https://www.udemy.com/course/design-e-planejamento-web-para-sites-de-alto-nivel/?referralCode=3C33D18BA1C270B373F9&couponCode=CP-DESC-20261105"
-                                class="btn btn--stroke">Ver Conteúdo</a>
-                            <a href="https://www.udemy.com/payment/checkout/express/course/6804285/?discountCode=CP-DESC-20261105"
-                                class="btn" data-modal-cupom data-modal-title="Design e Planejamento Web Para sites de alto
-                                impacto"
-                                data-modal-product-url="https://www.udemy.com/course/design-e-planejamento-web-para-sites-de-alto-nivel/?referralCode=3C33D18BA1C270B373F9&couponCode=CP-DESC-20261105">Quero
-                                Comprar</a>
-                        </div>
-
-
-                    </div>
-                </article>
-
-                <article class="courses__card">
-
-                    <picture class="courses__card__img">
-                        <source type="image/webp" srcset="images/cursos/curso-figma-html-css.webp">
-                        <img loading="lazy" src="images/cursos/curso-figma-html-css.png" alt="" width="424"
-                            height="240">
-                    </picture>
-
-
-                    <div class="courses__card__content">
-
-                        <h3 class="h3">Do Figma ao código HTML e CSS <span class="title--thin">O Design de Interfaces
-                                web
-                                completo</span>
-                        </h3>
-                        <p>Construa Interfaces de usuários INCRÍVEIS com o FIGMA e transforme tudo em páginas na web com
-                            HTML e CSS</p>
-                        <div class="courses__card__ctas">
-                            <a href="https://www.udemy.com/course/curso-do-figma-ao-codigo-o-design-da-interface-web-completo/?referralCode=AA0F15781CD612D52A6D&couponCode=CP-DESC-20261105"
-                                class="btn btn--stroke">Ver Conteúdo</a>
-                            <a href="https://www.udemy.com/payment/checkout/express/course/4747076/?discountCode=CP-DESC-20261105"
-                                class="btn" data-modal-cupom data-modal-title="Do Figma ao código HTML e CSS O Design de Interfaces
-                                web
-                                completo"
-                                data-modal-product-url="https://www.udemy.com/course/curso-do-figma-ao-codigo-o-design-da-interface-web-completo/?referralCode=AA0F15781CD612D52A6D&couponCode=CP-DESC-20261105">Quero
-                                Comprar</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="courses__card">
-                    <picture class="courses__card__img">
-                        <source type="image/webp" srcset="images/cursos/curso-logica-javascript.webp">
-                        <img loading="lazy" src="images/cursos/curso-logica-javascript.png" alt="" width="424"
-                            height="240">
-                    </picture>
-
-                    <div class="courses__card__content">
-                        <h3></h3>
-                        <p></p>
-                        <h3 class="h3">Lógica de Programação com JavaScript <span class="title--thin">com Fundamentos de
-                                Estrutura de Dados</span>
-                        </h3>
-                        <p>Dicas e macetes para dominar o CSS e evitar aqueles resultados indesejados na renderização da
-                            sua página</p>
-                        <div class="courses__card__ctas">
-                            <a href="https://www.udemy.com/course/logica-de-programacao-com-javascript-iniciando-no-frontend/?referralCode=90E65511BF3E1196B084&couponCode=CP-DESC-20261105"
-                                class="btn btn--stroke">Ver Conteúdo</a>
-                            <a href="https://www.udemy.com/payment/checkout/express/course/1337284/?discountCode=CP-DESC-20261105"
-                                class="btn" data-modal-cupom data-modal-title="Lógica de Programação com JavaScript com Fundamentos de
-                                Estrutura de Dados"
-                                data-modal-product-url="https://www.udemy.com/course/logica-de-programacao-com-javascript-iniciando-no-frontend/?referralCode=90E65511BF3E1196B084&couponCode=CP-DESC-20261105">
-                                Quero Comprar</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-            <dialog id="cupomModal" class="cupom-dialog" closedby="any">
-                <form method="dialog">
-                    <h3>Antes de continuar... 👇</h3>
-                    <p>
-                        Se ainda não tiver uma conta na <strong>Udemy</strong>, <a id="crie-conta-udemy"
-                            href="https://www.udemy.com/join/signup-popup/" target="_blank">crie uma
-                            antes de finalizar a compra</a>.</p>
-                    <p>
-                        Verifique também se o <strong>cupom do instrutor <i> CP-DESC-20261105 </i> está
-                            aplicado</strong>. Isso garante
-                        que você
-                        pagará o valor promocional e que o instrutor receba sua comissão corretamente.
-                    </p>
-                    <img src="images/cupom-udemy-aplicado.png"
-                        alt="Certifique-se de que o texto 'Código do Instrutor' foi aplicado antes de efetuar a compra no site da Udemy">
-                    <p class="alerta">
-                        ⚠️ O preço pode variar se você acessar diretamente pelo site da Udemy.
-                    </p>
-                    <label class="nao-mostrar">
-                        <input type="checkbox" id="naoMostrar" data-modal-checkbox> Não mostrar esta mensagem novamente
-                    </label>
-
-                    <div class="acoes">
-                        <!-- <button id="continuarBtn" class="continuar">Entendi, continuar</button> -->
-                        <a href="" id="continarCompra" class="continuar">Já tenho uma conta na Udemy. Quero comprar</a>
-                    </div>
-                </form>
-            </dialog>
-        </section>
-
-        <section class="testimonials">
-            <div class="container">
-                <h2 class="h2">Alguns Depoimentos <span class="title--thin">O que andam falando da gente por aí</span>
-                </h2>
-            </div>
-
-            <section class="testimonials__carousel">
-                <div class="testimonials__carousel__wrapper" tabindex="-1">
-                    <img loading="lazy" src="images/depoimentos/depoimento01.png"
-                        alt="Thais Medeiros - Estou amando o nivel de detalhes da explicagao do contetido pelo
-                    professor Daniel. Além disso, ele é super agil em responder duvidas e as responde com exceléncia. Recomendo!">
-                    <img loading="lazy" src="images/depoimentos/depoimento02.png" alt="Joao Gabriel - conteudo extremamente direto ao ponto e super explicativo! ja consegui                         aprender e botar muita coisa em pratica. comecei sem saber nada sobre
-                        desenvolvimento web ou programagao, ainda estou no segundo médulo do curso, mas com a base do meu site praticamente pronta. recomendo
-                        demais!">
-                    <img loading="lazy" src="images/depoimentos/depoimento03.png" alt="Daniel Augusto Brito de Carvalho - Muito informativo e bem explicado, a forma de linguagem utilizada
-                    pelo instrutor é para pessoas que nao sabem programar, para pessoas que nao entendem do assunto, nenhum termo técnico é utilizado sem
-                    que ele explique o que é 0 termo utilizado.">
-                    <img loading="lazy" src="images/depoimentos/depoimento04.png" alt="Aleandro Souza Silva - De cursos que ja fiz aqui, esse esta sendo um dos melhores, a didatica do
-                        curso é excelente, realmente nao imaginava que eu iria entender bastante
-                        conteudo em tao pouco tempo de estudo.show">
-                    <img loading="lazy" src="images/depoimentos/depoimento05.png" alt="Jos Carlos Dos Santos - O professor tem uma otima didatica para ensinar, quem nao aprender com ele
-                    nao aprende com mais ninguém, pois ele explica tudo de forma minuciosa e não basta assistir e fazer o curso uma Unica vez , faga e refaga tudo do zero até
-                    aprender ! vocé compreender nao significa que vocé aprendeu !! Otimo curso por
-                    um valor insignificante que sorte os jovens de hoje em dia tem">
-                    <img loading="lazy" src="images/depoimentos/depoimento06.png" alt="Danilo Cesar Do Prado - Para quem nao sabe nada (tipo eu) estou achando bom, mas légico
-                        que assistindo, fazendo os exercicios propostos em aula e tento fazer
-                        alguns extras fora do curso">
-                    <img loading="lazy" src="images/depoimentos/depoimento07.png" alt="Aleandro Souza Silva - De cursos que ja fiz aqui, esse esta sendo um dos melhores, a didatica do
-                    curso é excelente, realmente nao imaginava que eu iria entender bastante
-                    conteudo em tao pouco tempo de estudo.show">
-                    <img loading="lazy" src="images/depoimentos/depoimento08.png" alt="Jhone Silva Osorio - Eu nunca imaginei, que seria tao gratificante estudar programagao, esta
-                        sendo uma experiéncia extraordinaria.">
-                </div>
-            </section>
-        </section>
-
-        <section class="books container container-max-width" id="ebooks">
-            <h2 class="h2">E-books da Serliv <span class="title--thin"> Livros digitais para você se especializar ainda
-                    mais</span></h2>
-
-            <div class="books__list">
-                <article class="books__card">
-
-                    <img src="images/livros/livro-html-css.png" srcset="
-    images/livros/livro-html-css.png 195w,
-    images/livros/livro-html-css-4x.png 776w" sizes="(min-width: 64rem) 49rem, 12.43rem" alt=""
-                        class="books__card__img" loading="lazy" />
-
-                    <div class="books__card__content">
-                        <h3 class="h3">HTML e CSS <span class="title--thin"> Fundamentos da Construção Web</span></h3>
-                        <h4 class="books__card__price">R$ 34,90</h4>
-                        <p>O guia essencial para quem deseja se especializar na criação de páginas na web. </p>
-                        <p>Não importa se você nunca escreveu uma linha de código na vida ou se já brincou um pouco com
-                            algumas tags e propriedades. Começaremos do absoluto zero, desmistificando cada conceito com
-                            explicações claras, exemplos práticos e exercícios que o desafiarão a aplicar o que
-                            aprendeu.</p>
-
-                        <div class="books__card__ctas">
-                            <a href="https://drive.google.com/file/d/1edJXx1xOjmIzuCmx89T5_d5xLEd40mKy/view?usp=sharing"
-                                class="btn btn--ghost">Ver Demonstração</a>
-                            <a href="livro-html-css/" class="btn btn--stroke" target="_blank">Saiba
-                                mais</a>
-                            <a href="https://pay.hotmart.com/S100604002I" class="btn">Comprar Agora</a>
-                        </div>
-                    </div>
-                </article>
-                <article class="books__card">
-
-                    <img src="images/livros/melhorias-js.png" srcset="
-    images/livros/melhorias-js.png 199w,
-    images/livros/melhorias-js-4x.png 794w" sizes="(min-width: 64rem) 49rem, 12.43rem" alt="" class="books__card__img"
-                        loading="lazy" />
-
-
-                    <div class="books__card__content">
-                        <h3 class="h3">Melhores Práticas Javascript <span class="title--thin"> O guia essencial para
-                                quem busca excelência na programação</span></h3>
-                        <h4 class="books__card__price">R$ 22,90</h4>
-                        <p>Eleve o seu código para outro patamar e melhore significativamente a qualidade do o seu
-                            código. Aprenda com exemplos práticos e veja as vantagens e os benefícios de aplicar as
-                            melhores práticas de programação com Javascript</p>
-
-                        <div class="books__card__ctas">
-                            <a href="https://drive.google.com/file/d/1xcwOqrZ287QyJivQ5qEngwfHOlJfB3HP/view?usp=sharing"
-                                class="btn btn--ghost">Ver Demonstração</a>
-                            <a href="melhores-praticas-js/" class="btn btn--stroke" target="_blank">Saiba mais</a>
-                            <a href="https://pay.hotmart.com/W97225734H" class="btn">Comprar Agora</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="books__card">
-
-                    <img src="images/livros/refatoracao-js.png" srcset="
-    images/livros/refatoracao-js.png 195w,
-    images/livros/refatoracao-js-4x.png 776w" sizes="(min-width: 64rem) 49rem, 12.43rem" alt=""
-                        class="books__card__img" loading="lazy" />
-
-                    <div class="books__card__content">
-                        <h3 class="h3">50 Dicas de Refatoração com Javascript <span class="title--thin"> Descubra o
-                                segredo dos programadores experientes</span></h3>
-                        <h4 class="books__card__price">R$ 14,90</h4>
-                        <p>Eleve o seu código para outro patamar e melhore significativamente a qualidade do o seu
-                            código. Aprenda com exemplos práticos e veja as vantagens e os benefícios de aplicar as
-                            técnicas de refatoração apresentadas neste livro</p>
-
-                        <div class="books__card__ctas">
-                            <a href="https://drive.google.com/file/d/1yuLJ37psCx1CjL-WnVVq5V2GzcNn3WhU/view?usp=sharing"
-                                class="btn btn--ghost">Ver Demonstração</a>
-                            <a href="livro-refatoracao-javascript/" class="btn btn--stroke" target="_blank">Saiba
-                                mais</a>
-                            <a href="https://pay.hotmart.com/B92973901Y" class="btn">Comprar Agora</a>
-                        </div>
-                    </div>
-                </article>
-            </div>
-
-        </section>
-
-        <section class="news">
-            <div id="channels"></div>
-            <h2 class="h2">Não perca as Novidades Serliv <span class="title--thin">Atualizações, Promoções, Links
-                    Interessantes, Vídeos novos no canal. Saiba tudo em primeira mão.</span></h2>
-            <div class="news__content">
-                <p class="news__disclaimer sm-sr-only">Escolha seu app <br> preferido</p>
-                <img src="images/news-seta.svg" alt="" class="sm-hide md-show">
-                <div class="news__whatsapp news_icon_btn">
-                    <img src="images/whatsapp.svg" alt="Whatsapp logo">
-                    <span class="sm-sr-only">Whatsapp</span>
-                </div>
-                <div class="news__Telegram news_icon_btn">
-                    <img src="images/telegram.svg" alt="Telegram logo">
-                    <span class="sm-sr-only">Telegram</span>
-                </div>
-
-                <a href="news/" class="btn" target="_blank">Saiba mais</a>
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer class="footer" id="socialmedia">
-        <div class="container">
-
-            <img src="images/logo-serliv.svg" alt="Serliv logotipo" class="footer__logo">
-
-            <p>Entre em contato conosco através de nossas redes sociais</p>
-
-            <ul class="footer__socialLinks">
-                <li>
-                    <a href="http://www.linkedin.com/in/serliv">
-                        <img src="images/mdi_linkedin.svg" alt="">
-                        <span>LinkedIn</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.youtube.com/@serliv">
-                        <img src="images/mdi_youtube.svg" alt="">
-                        <span>YouTube</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.instagram.com/serlivcursos/">
-                        <img src="images/mdi_instagram.svg" alt="">
-                        <span>Instagram</span>
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://wa.me/351000000000">
-                        <img src="images/whatsapp-icomoon.svg" alt="">
-                        <span>WhatsApp</span>
-                    </a>
-                </li>
-            </ul>
-
+    <section class="community wrap section" id="channels">
+      <div>
+        <p class="prompt">Comunidade Serliv</p>
+        <h2>Continue aprendendo<span class="period">.</span></h2>
+        <p class="lead">Assista às aulas gratuitas no YouTube. Para receber vídeos novos e cupons dos cursos, escolha um dos canais abaixo.</p>
+        <div class="actions">
+          <a class="button" href="https://www.youtube.com/@serliv"><svg aria-hidden="true"><use href="#play"/></svg>YouTube</a>
+          <a class="under" href="https://whatsapp.com/channel/0029Vb2hRpT3mFY01rV5du2P">WhatsApp</a>
+          <a class="under" href="https://t.me/serlivnews">Telegram</a>
         </div>
-
-        <div class="container">
-
-            <a class="footer__supportLink" href="/contribua">Apoie o Projeto Serliv</a>
-        </div>
-    </footer>
-
-    <script src="js/hamburguer.js"></script>
-    <script src="js/depoimentos.js"></script>
-    <script src="js/carousel.js"></script>
-    <script src="js/heroParallax.js"></script>
-    <script src="js/modal.js"></script>
-
-    <script>
-        document.body.classList.replace("no-js", "js")
-        new HamburguerMenu();
-        setupTestimonials({ wrapper: ".testimonials__carousel__wrapper", items: "img" })
-
-        setupHeroParallax(".hero")
-        setupModal("[data-modal-cupom]", "#cupomModal")
-
-    </script>
-
+      </div>
+      <figure>
+        <img src="images/perfil-daniel.png" alt="Daniel Tapias Morales" loading="lazy">
+        <figcaption>Daniel Tapias Morales</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer class="wrap" id="socialmedia">
+    <a href="#topo" class="wordmark" aria-label="Serliv, voltar ao topo">
+      <!-- <img src="favicon.svg" alt="" width="46" height="46">serliv</a> -->
+       <img src="images/logo-serliv.svg" alt="Serliv Logotipo">
+    <a href="https://www.linkedin.com/in/serliv">LinkedIn</a>
+    <a href="https://www.instagram.com/serlivcursos/">Instagram</a>
+    <a href="https://www.youtube.com/@serliv">YouTube</a>
+  </footer>
 </body>
-
 </html>
